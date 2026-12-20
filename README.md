@@ -69,4 +69,4 @@ Built against dsh `0.2.0-rc.2` client services (`uiSession` / `sessions`); may n
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE) — MIT-style terms for everyone except Anthropic, PBC. See [LICENSE](LICENSE).
